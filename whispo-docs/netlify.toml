@@ -1,0 +1,3 @@
+[build]
+  command = "[ -x node_modules/.bin/vitepress ] || npm ci; npm run docs:build"
+  publish = ".vitepress/dist"
