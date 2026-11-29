@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en" data-root="..">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Theme settings | Whispo Docs</title>
+  <meta name="description" content="Theme settings control the look of your whole store: logo, colors, fonts, spacing, corner shapes, animations, cart and search. Individual sections can then choo">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem('whispo-docs-theme');
+      if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+    })();
+  </script>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="icon-button menu-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>Whispo <span class="brand-sub">Docs</span></a>
+      <button class="search-button" type="button" data-search-open aria-label="Search the docs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span><kbd>⌘K</kbd></button>
+      <nav class="topnav" aria-label="Main"><a href="../getting-started/installation.html">Getting started</a><a href="index.html" class="active">Theme settings</a><a href="../sections/index.html">Sections</a><a href="../product-page/product-information.html">Product page</a><a href="../pages/collection.html">Pages</a><details class="nav-dropdown"><summary>Help <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="nav-dropdown-menu"><a href="../help/faq.html">FAQ</a><a href="../support/support-policy.html">Support policy</a><a href="../support/changelog.html">Release notes</a></div></details><a href="../support/changelog.html" class="nav-version">v1.0.0</a></nav>
+      <button class="icon-button theme-toggle" type="button" aria-label="Switch between light and dark mode"><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+    </div>
+  </header>
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Documentation"><section class="sidebar-group"><h2>Getting started</h2><ul><li><a href="../getting-started/installation.html">Install Whispo</a></li><li><a href="../getting-started/setup-checklist.html">Setup checklist</a></li><li><a href="../getting-started/theme-editor.html">Theme editor basics</a></li><li><a href="../getting-started/updating.html">Update Whispo</a></li></ul></section><section class="sidebar-group"><h2>Theme settings</h2><ul><li><a href="index.html" aria-current="page">Theme settings</a></li><li><a href="color-schemes.html">Color schemes</a></li></ul></section><section class="sidebar-group"><h2>Header and footer</h2><ul><li><a href="../header/announcement-bar.html">Announcement bar</a></li><li><a href="../header/header.html">Header</a></li><li><a href="../header/mega-menu.html">Mega menu</a></li><li><a href="../footer/footer.html">Footer</a></li></ul></section><section class="sidebar-group"><h2><a href="../sections/index.html">Sections</a></h2><ul><li><details><summary>Hero and banners<svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary><ul><li><a href="../sections/slideshow.html">Slideshow</a></li><li><a href="../sections/image-banner.html">Image banner</a></li><li><a href="../sections/countdown-banner.html">Countdown banner</a></li><li><a href="../sections/reveal-image.html">Reveal image</a></li></ul></details></li><li><details><summary>Products and collections<svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary><ul><li><a href="../sections/featured-collection.html">Featured collection</a></li><li><a href="../sections/featured-product.html">Featured product</a></li><li><a href="../sections/new-arrivals-showcase.html">New arrivals showcase</a></li><li><a href="../sections/featured-collection-grid.html">Featured collection grid</a></li><li><a href="../sections/shop-by-category.html">Shop by category</a></li><li><a href="../sections/bundle-builder.html">Bundle builder</a></li><li><a href="../sections/beauty-bundle-feature.html">Beauty bundle feature</a></li><li><a href="../sections/product-3d.html">3D product</a></li><li><a href="../sections/routine-builder.html">Routine builder</a></li></ul></details></li><li><details><summary>Storytelling<svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary><ul><li><a href="../sections/product-story.html">Product story</a></li><li><a href="../sections/image-text-collage.html">Image with text collage</a></li><li><a href="../sections/ticker-duo.html">Ticker duo</a></li><li><a href="../sections/before-after.html">Before and after</a></li><li><a href="../sections/timeline.html">Timeline</a></li><li><a href="../sections/icons-with-text.html">Icons with text</a></li><li><a href="../sections/logo-marquee.html">Logo marquee</a></li></ul></details></li><li><details><summary>Trust and conversion<svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary><ul><li><a href="../sections/client-trust-testimonials.html">Client trust testimonials</a></li><li><a href="../sections/faq-split-gallery.html">FAQ split gallery</a></li><li><a href="../sections/comparison-table.html">Comparison table</a></li><li><a href="../sections/store-locator.html">Store locator</a></li><li><a href="../sections/wholesale-b2b.html">Wholesale / B2B</a></li></ul></details></li><li><details><summary>Blog and custom content<svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary><ul><li><a href="../sections/featured-blog-posts.html">Featured blog posts</a></li><li><a href="../sections/theme-features.html">Theme features</a></li><li><a href="../sections/custom-liquid.html">Custom Liquid</a></li></ul></details></li></ul></section><section class="sidebar-group"><h2>Drawers and pop-ups</h2><ul><li><a href="../overlays/cart-drawer.html">Cart drawer</a></li><li><a href="../overlays/search-popup.html">Search pop-up</a></li><li><a href="../overlays/quick-view.html">Quick view</a></li></ul></section><section class="sidebar-group"><h2>Product page</h2><ul><li><a href="../product-page/product-information.html">Product information</a></li><li><a href="../product-page/templates.html">Product templates</a></li><li><a href="../product-page/ingredients-spotlight.html">Ingredients spotlight</a></li><li><a href="../product-page/routine-steps.html">Routine steps</a></li><li><a href="../product-page/product-facts.html">Product facts</a></li><li><a href="../product-page/you-may-also-like.html">You may also like</a></li><li><a href="../product-page/product-recommendations.html">Product recommendations</a></li></ul></section><section class="sidebar-group"><h2>Pages and templates</h2><ul><li><a href="../pages/collection.html">Collection page</a></li><li><a href="../pages/collection-hero.html">Collection hero</a></li><li><a href="../pages/collections-list.html">Collections list page</a></li><li><a href="../pages/search-results.html">Search results page</a></li><li><a href="../pages/cart-page.html">Cart page</a></li><li><a href="../pages/blog.html">Blog</a></li><li><a href="../pages/blog-post.html">Blog post</a></li><li><a href="../pages/page.html">Page</a></li><li><a href="../pages/contact.html">Contact page</a></li><li><a href="../pages/our-story.html">Our Story page</a></li><li><a href="../pages/skin-quiz.html">Skin quiz page</a></li><li><a href="../pages/gift-card.html">Gift card page</a></li><li><a href="../pages/404.html">404 page</a></li><li><a href="../pages/password.html">Password page</a></li></ul></section><section class="sidebar-group"><h2>Help</h2><ul><li><a href="../help/faq.html">Frequently asked questions</a></li><li><a href="../help/languages-and-markets.html">Languages and markets</a></li><li><a href="../support/support-policy.html">Support policy</a></li><li><a href="../support/changelog.html">Release notes</a></li></ul></section></aside>
+    <div class="sidebar-backdrop" data-sidebar-close></div>
+    <main id="main" class="content">
+      <article class="doc"><h1 id="theme-settings" tabindex="-1">Theme settings <a class="header-anchor" href="#theme-settings" aria-label="Permalink to &quot;Theme settings&quot;">&ZeroWidthSpace;</a></h1>
+<p>Theme settings control the look of your whole store: logo, colors, fonts, spacing, corner shapes, animations, cart and search. Individual sections can then choose a color scheme and their own spacing.</p>
+<p>To open theme settings, click the <strong>gear icon</strong> (Theme settings) in the left bar of the theme editor.</p>
+<h2 id="logo-and-favicon" tabindex="-1">Logo and favicon <a class="header-anchor" href="#logo-and-favicon" aria-label="Permalink to &quot;Logo and favicon&quot;">&ZeroWidthSpace;</a></h2>
+<p>Your logo shows in the header and, unless you choose another one, in the footer's <strong>Brand</strong> block. Upload a light version as <strong>Logo on dark backgrounds</strong> for dark color schemes and image overlays.</p>
+<p>Use a .png or .svg logo with a transparent background, at least twice the width you display it at, so it stays sharp on high-resolution screens.</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Logo</strong></td>
+<td>Upload or select an image.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Logo on dark backgrounds</strong></td>
+<td>Optional. Used over dark images and dark color schemes.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Logo width</strong></td>
+<td>From 50 to 300px.</td>
+<td>120px</td>
+</tr>
+<tr>
+<td><strong>Logo width on mobile</strong></td>
+<td>From 40 to 200px.</td>
+<td>96px</td>
+</tr>
+<tr>
+<td><strong>Favicon</strong></td>
+<td>32 x 32px .png recommended</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="colors" tabindex="-1">Colors <a class="header-anchor" href="#colors" aria-label="Permalink to &quot;Colors&quot;">&ZeroWidthSpace;</a></h2>
+<p>Whispo uses <strong>color schemes</strong>: named sets of background, text, button, border and accent colors. Each section has a <strong>Color scheme</strong> setting, so you set colors once and reuse them across the store.</p>
+<p>See <a href="color-schemes.html">Color schemes</a> for every color role and the default schemes.</p>
+<h2 id="typography" tabindex="-1">Typography <a class="header-anchor" href="#typography" aria-label="Permalink to &quot;Typography&quot;">&ZeroWidthSpace;</a></h2>
+<p>Whispo uses three fonts: a <strong>heading</strong> font, a <strong>body text</strong> font, and an <strong>accent</strong> font for highlighted words and quotes. All three come from the Shopify font library, so they load quickly and don't need a license.</p>
+<h3 id="headings" tabindex="-1">Headings <a class="header-anchor" href="#headings" aria-label="Permalink to &quot;Headings&quot;">&ZeroWidthSpace;</a></h3>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Font</strong></td>
+<td>A font from the Shopify font library.</td>
+<td>Fraunces</td>
+</tr>
+<tr>
+<td><strong>Heading size</strong></td>
+<td>From 80 to 130%.</td>
+<td>100%</td>
+</tr>
+<tr>
+<td><strong>Heading letter case</strong></td>
+<td>Options: Default, Uppercase.</td>
+<td>Default</td>
+</tr>
+</tbody>
+</table>
+<h3 id="body-text" tabindex="-1">Body text <a class="header-anchor" href="#body-text" aria-label="Permalink to &quot;Body text&quot;">&ZeroWidthSpace;</a></h3>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Font</strong></td>
+<td>A font from the Shopify font library.</td>
+<td>Figtree</td>
+</tr>
+<tr>
+<td><strong>Body text size</strong></td>
+<td>From 90 to 120%.</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table>
+<h3 id="accent" tabindex="-1">Accent <a class="header-anchor" href="#accent" aria-label="Permalink to &quot;Accent&quot;">&ZeroWidthSpace;</a></h3>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Font</strong></td>
+<td>Used for highlighted words and quotes.</td>
+<td>Fraunces</td>
+</tr>
+</tbody>
+</table>
+<h2 id="layout" tabindex="-1">Layout <a class="header-anchor" href="#layout" aria-label="Permalink to &quot;Layout&quot;">&ZeroWidthSpace;</a></h2>
+<p>Sets the maximum page width, the margin at the sides of the page, and the default space between sections. Sections that have their own padding settings add to or override this space.</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Page width</strong></td>
+<td>Options: Narrow, Normal, Wide.</td>
+<td>Normal</td>
+</tr>
+<tr>
+<td><strong>Page margin</strong></td>
+<td>From 12 to 64px.</td>
+<td>40px</td>
+</tr>
+<tr>
+<td><strong>Space between sections</strong></td>
+<td>Desktop. Sections with their own spacing setting can override it. From 32 to 160px.</td>
+<td>96px</td>
+</tr>
+<tr>
+<td><strong>Space between sections on mobile</strong></td>
+<td>From 24 to 96px.</td>
+<td>56px</td>
+</tr>
+</tbody>
+</table>
+<h2 id="buttons-inputs-and-cards" tabindex="-1">Buttons, inputs and cards <a class="header-anchor" href="#buttons-inputs-and-cards" aria-label="Permalink to &quot;Buttons, inputs and cards&quot;">&ZeroWidthSpace;</a></h2>
+<p>Controls the shape of buttons, form fields, cards and images across the store. Set the corner radius to 0 for a sharp, editorial look, or raise it for a soft, rounded look.</p>
+<h3 id="buttons" tabindex="-1">Buttons <a class="header-anchor" href="#buttons" aria-label="Permalink to &quot;Buttons&quot;">&ZeroWidthSpace;</a></h3>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Corner radius</strong></td>
+<td>From 0 to 40px.</td>
+<td>14px</td>
+</tr>
+<tr>
+<td><strong>Button height</strong></td>
+<td>From 40 to 64px.</td>
+<td>52px</td>
+</tr>
+</tbody>
+</table>
+<h3 id="inputs" tabindex="-1">Inputs <a class="header-anchor" href="#inputs" aria-label="Permalink to &quot;Inputs&quot;">&ZeroWidthSpace;</a></h3>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Corner radius</strong></td>
+<td>From 0 to 30px.</td>
+<td>12px</td>
+</tr>
+</tbody>
+</table>
+<h3 id="cards-and-media" tabindex="-1">Cards and media <a class="header-anchor" href="#cards-and-media" aria-label="Permalink to &quot;Cards and media&quot;">&ZeroWidthSpace;</a></h3>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Corner radius</strong></td>
+<td>From 0 to 40px.</td>
+<td>20px</td>
+</tr>
+<tr>
+<td><strong>Image corner radius</strong></td>
+<td>From 0 to 40px.</td>
+<td>16px</td>
+</tr>
+</tbody>
+</table>
+<h2 id="animations" tabindex="-1">Animations <a class="header-anchor" href="#animations" aria-label="Permalink to &quot;Animations&quot;">&ZeroWidthSpace;</a></h2>
+<p>Sections fade in as they scroll into view, and cards and buttons react on hover. Both are turned off automatically for shoppers who have set their device to reduce motion.</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reveal sections on scroll</strong></td>
+<td>Sections fade in as they come into view. Turned off for visitors who prefer reduced motion.</td>
+<td>On</td>
+</tr>
+<tr>
+<td><strong>Show hover effects</strong></td>
+<td>On or off.</td>
+<td>On</td>
+</tr>
+</tbody>
+</table>
+<h2 id="cart" tabindex="-1">Cart <a class="header-anchor" href="#cart" aria-label="Permalink to &quot;Cart&quot;">&ZeroWidthSpace;</a></h2>
+<p>Choose whether <strong>Add to cart</strong> opens the <a href="../overlays/cart-drawer.html">cart drawer</a> or goes to the <a href="../pages/cart-page.html">cart page</a>.</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cart type</strong></td>
+<td>Options: Drawer, Page.</td>
+<td>Drawer</td>
+</tr>
+<tr>
+<td><strong>Show cart note</strong></td>
+<td>On or off.</td>
+<td>On</td>
+</tr>
+<tr>
+<td><strong>Show currency codes</strong></td>
+<td>On or off.</td>
+<td>Off</td>
+</tr>
+</tbody>
+</table>
+<h2 id="search" tabindex="-1">Search <a class="header-anchor" href="#search" aria-label="Permalink to &quot;Search&quot;">&ZeroWidthSpace;</a></h2>
+<p>Controls the <a href="../overlays/search-popup.html">search pop-up</a> that opens from the header.</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Show suggestions while typing</strong></td>
+<td>On or off.</td>
+<td>On</td>
+</tr>
+<tr>
+<td><strong>Show product prices</strong></td>
+<td>On or off.</td>
+<td>On</td>
+</tr>
+</tbody>
+</table>
+<h2 id="social-media" tabindex="-1">Social media <a class="header-anchor" href="#social-media" aria-label="Permalink to &quot;Social media&quot;">&ZeroWidthSpace;</a></h2>
+<p>Add the full link to each account. Icons appear in the footer's <strong>Brand</strong> block for every account you fill in.</p>
+<h3 id="accounts" tabindex="-1">Accounts <a class="header-anchor" href="#accounts" aria-label="Permalink to &quot;Accounts&quot;">&ZeroWidthSpace;</a></h3>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Instagram</strong></td>
+<td><a href="https://instagram.com/shopify" target="_blank" rel="noopener">https://instagram.com/shopify<svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Facebook</strong></td>
+<td><a href="https://facebook.com/shopify" target="_blank" rel="noopener">https://facebook.com/shopify<svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>TikTok</strong></td>
+<td><a href="https://tiktok.com/@shopify" target="_blank" rel="noopener">https://tiktok.com/@shopify<svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Pinterest</strong></td>
+<td><a href="https://pinterest.com/shopify" target="_blank" rel="noopener">https://pinterest.com/shopify<svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>YouTube</strong></td>
+<td><a href="https://youtube.com/shopify" target="_blank" rel="noopener">https://youtube.com/shopify<svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>X (Twitter)</strong></td>
+<td><a href="https://x.com/shopify" target="_blank" rel="noopener">https://x.com/shopify<svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="related-articles" tabindex="-1">Related articles <a class="header-anchor" href="#related-articles" aria-label="Permalink to &quot;Related articles&quot;">&ZeroWidthSpace;</a></h2>
+<ul>
+<li><a href="color-schemes.html">Color schemes</a></li>
+<li><a href="../header/header.html">Header</a></li>
+<li><a href="../footer/footer.html">Footer</a></li>
+</ul>
+</article>
+      <nav class="pager" aria-label="Previous and next articles"><a class="pager-link prev" href="../getting-started/updating.html"><span>Previous</span>Update Whispo</a><a class="pager-link next" href="color-schemes.html"><span>Next</span>Color schemes</a></nav>
+    </main>
+    <aside class="outline" aria-label="On this page"><p class="outline-title">On this page</p><ul><li class="lvl-2"><a href="#logo-and-favicon">Logo and favicon</a></li><li class="lvl-2"><a href="#colors">Colors</a></li><li class="lvl-2"><a href="#typography">Typography</a></li><li class="lvl-3"><a href="#headings">Headings</a></li><li class="lvl-3"><a href="#body-text">Body text</a></li><li class="lvl-3"><a href="#accent">Accent</a></li><li class="lvl-2"><a href="#layout">Layout</a></li><li class="lvl-2"><a href="#buttons-inputs-and-cards">Buttons, inputs and cards</a></li><li class="lvl-3"><a href="#buttons">Buttons</a></li><li class="lvl-3"><a href="#inputs">Inputs</a></li><li class="lvl-3"><a href="#cards-and-media">Cards and media</a></li><li class="lvl-2"><a href="#animations">Animations</a></li><li class="lvl-2"><a href="#cart">Cart</a></li><li class="lvl-2"><a href="#search">Search</a></li><li class="lvl-2"><a href="#social-media">Social media</a></li><li class="lvl-3"><a href="#accounts">Accounts</a></li><li class="lvl-2"><a href="#related-articles">Related articles</a></li></ul></aside>
+  </div>
+  <footer class="site-footer">
+    <p>Whispo, a Shopify theme for beauty, skincare and lifestyle brands.</p>
+    <p>© Selliro</p>
+  </footer>
+  <dialog class="search-dialog" aria-label="Search the docs">
+    <form method="dialog" class="search-form" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" class="search-input" placeholder="Search the docs" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="search-results">
+      <button class="search-close" value="close" aria-label="Close search">Esc</button>
+    </form>
+    <ul id="search-results" class="search-results" role="listbox"></ul>
+    <p class="search-footer"><kbd>↑</kbd><kbd>↓</kbd> to move <kbd>Enter</kbd> to open <kbd>Esc</kbd> to close</p>
+  </dialog>
+  <script src="../assets/js/search-index.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
